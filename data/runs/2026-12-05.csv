@@ -355,3 +355,5 @@ fetched_at,site,city,show_id,session_id,session_time,status,listings,requests,er
 2026-12-05T15:04:59+08:00,piaoniu,guangzhou,784190,14962115,2026-12-06T19:00:00+08:00,ok,34,12,
 2026-12-05T15:10:11+08:00,motianlun,guangzhou,69eb16b469f432000151d062,,,failed,0,1,FetchError: https://m.motianlun.cn/showapi/pub/v3/show/69eb16b469f432000151d062/sessionone: HTTP Error 418: 
 2026-12-05T15:10:11+08:00,piaoniu,guangzhou,784190,14962115,2026-12-06T19:00:00+08:00,ok,35,12,
+2026-12-05T15:15:10+08:00,motianlun,guangzhou,69eb16b469f432000151d062,,,failed,0,1,FetchError: https://m.motianlun.cn/showapi/pub/v3/show/69eb16b469f432000151d062/sessionone: HTTP Error 418: 
+2026-12-05T15:15:10+08:00,piaoniu,guangzhou,784190,14962115,2026-12-06T19:00:00+08:00,ok,36,12,
